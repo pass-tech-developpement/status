@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:39:36.962Z",
+  "generatedAt": "2026-11-28T22:56:44.632Z",
   "intervalMinutes": 5,
   "targets": [
     {
@@ -7,10 +7,10 @@
       "name": "Supervision Pass Tech",
       "url": "https://services.tech.fr/",
       "current": {
-        "timestamp": "2026-11-28T17:39:36.962Z",
+        "timestamp": "2026-11-28T22:56:44.632Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 962,
+        "responseTimeMs": 786,
         "error": null
       },
       "availability": {
@@ -19,8 +19,8 @@
         "last30d": 91.9
       },
       "latencyMs": {
-        "latest": 962,
-        "avg": 934,
+        "latest": 786,
+        "avg": 891,
         "p95": 962
       },
       "tls": {
@@ -321,8 +321,8 @@
         },
         {
           "date": "2026-11-28",
-          "checks": 3,
-          "up": 3
+          "checks": 4,
+          "up": 4
         }
       ],
       "incidents": [
@@ -339,10 +339,10 @@
       "name": "Portail Mon espace MEJ",
       "url": "https://mej.tech.fr/",
       "current": {
-        "timestamp": "2026-11-28T17:39:36.962Z",
+        "timestamp": "2026-11-28T22:56:44.632Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1071,
+        "responseTimeMs": 1210,
         "error": null
       },
       "availability": {
@@ -351,9 +351,9 @@
         "last30d": 91.9
       },
       "latencyMs": {
-        "latest": 1071,
-        "avg": 951,
-        "p95": 1071
+        "latest": 1210,
+        "avg": 1044,
+        "p95": 1210
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
@@ -653,8 +653,8 @@
         },
         {
           "date": "2026-11-28",
-          "checks": 3,
-          "up": 3
+          "checks": 4,
+          "up": 4
         }
       ],
       "incidents": [
@@ -671,10 +671,10 @@
       "name": "CRM Twenty (MEJ)",
       "url": "https://mej-crm.tech.fr/healthz",
       "current": {
-        "timestamp": "2026-11-28T17:39:36.962Z",
+        "timestamp": "2026-11-28T22:56:44.632Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 581,
+        "responseTimeMs": 595,
         "error": null
       },
       "availability": {
@@ -683,9 +683,9 @@
         "last30d": 91.9
       },
       "latencyMs": {
-        "latest": 581,
-        "avg": 638,
-        "p95": 781
+        "latest": 595,
+        "avg": 591,
+        "p95": 744
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
@@ -985,8 +985,8 @@
         },
         {
           "date": "2026-11-28",
-          "checks": 3,
-          "up": 3
+          "checks": 4,
+          "up": 4
         }
       ],
       "incidents": [
@@ -1003,10 +1003,10 @@
       "name": "ENT scolaire",
       "url": "https://www.ent-scolaire.fr/",
       "current": {
-        "timestamp": "2026-11-28T17:39:36.962Z",
+        "timestamp": "2026-11-28T22:56:44.632Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1086,
+        "responseTimeMs": 1246,
         "error": null
       },
       "availability": {
@@ -1015,9 +1015,9 @@
         "last30d": 99.1
       },
       "latencyMs": {
-        "latest": 1086,
-        "avg": 1014,
-        "p95": 1177
+        "latest": 1246,
+        "avg": 1031,
+        "p95": 1246
       },
       "tls": {
         "validTo": "2027-01-24T13:04:31.000Z",
@@ -1317,8 +1317,8 @@
         },
         {
           "date": "2026-11-28",
-          "checks": 3,
-          "up": 3
+          "checks": 4,
+          "up": 4
         }
       ],
       "incidents": [
