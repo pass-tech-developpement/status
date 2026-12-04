@@ -1,27 +1,6 @@
 {
   "points": [
     {
-      "timestamp": "2026-11-03T21:50:24.899Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 584,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-04T01:45:26.120Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 590,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-04T08:08:45.379Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 468,
-      "error": null
-    },
-    {
       "timestamp": "2026-11-04T16:19:17.935Z",
       "isUp": false,
       "httpStatus": null,
@@ -692,6 +671,13 @@
       "httpStatus": null,
       "responseTimeMs": 10492,
       "error": "UND_ERR_CONNECT_TIMEOUT — fetch failed"
+    },
+    {
+      "timestamp": "2026-12-04T09:17:13.403Z",
+      "isUp": false,
+      "httpStatus": null,
+      "responseTimeMs": 10494,
+      "error": "UND_ERR_CONNECT_TIMEOUT — fetch failed"
     }
   ],
   "daily": [
@@ -1012,6 +998,11 @@
     },
     {
       "date": "2026-12-03",
+      "checks": 1,
+      "up": 0
+    },
+    {
+      "date": "2026-12-04",
       "checks": 1,
       "up": 0
     }
