@@ -1,13 +1,6 @@
 {
   "points": [
     {
-      "timestamp": "2026-11-05T02:17:06.581Z",
-      "isUp": false,
-      "httpStatus": null,
-      "responseTimeMs": 10494,
-      "error": "UND_ERR_CONNECT_TIMEOUT — fetch failed"
-    },
-    {
       "timestamp": "2026-11-05T09:38:50.672Z",
       "isUp": false,
       "httpStatus": null,
@@ -678,6 +671,13 @@
       "httpStatus": null,
       "responseTimeMs": 10494,
       "error": "UND_ERR_CONNECT_TIMEOUT — fetch failed"
+    },
+    {
+      "timestamp": "2026-12-05T08:56:46.746Z",
+      "isUp": false,
+      "httpStatus": null,
+      "responseTimeMs": 10494,
+      "error": "UND_ERR_CONNECT_TIMEOUT — fetch failed"
     }
   ],
   "daily": [
@@ -1008,7 +1008,7 @@
     },
     {
       "date": "2026-12-05",
-      "checks": 1,
+      "checks": 2,
       "up": 0
     }
   ],
