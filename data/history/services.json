@@ -1,27 +1,6 @@
 {
   "points": [
     {
-      "timestamp": "2026-11-08T16:06:55.334Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 896,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-08T20:27:38.884Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 697,
-      "error": null
-    },
-    {
-      "timestamp": "2026-11-08T23:57:17.857Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 787,
-      "error": null
-    },
-    {
       "timestamp": "2026-11-09T05:59:02.680Z",
       "isUp": true,
       "httpStatus": 200,
@@ -643,6 +622,13 @@
       "httpStatus": 200,
       "responseTimeMs": 1108,
       "error": null
+    },
+    {
+      "timestamp": "2026-12-09T00:22:28.081Z",
+      "isUp": true,
+      "httpStatus": 200,
+      "responseTimeMs": 943,
+      "error": null
     }
   ],
   "daily": [
@@ -989,6 +975,11 @@
     {
       "date": "2026-12-08",
       "checks": 2,
+      "up": 1
+    },
+    {
+      "date": "2026-12-09",
+      "checks": 1,
       "up": 1
     }
   ],
