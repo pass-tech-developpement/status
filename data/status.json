@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T16:36:20.662Z",
+  "generatedAt": "2026-12-11T08:13:13.160Z",
   "intervalMinutes": 5,
   "targets": [
     {
@@ -7,25 +7,25 @@
       "name": "Supervision Pass Tech",
       "url": "https://services.tech.fr/",
       "current": {
-        "timestamp": "2026-12-10T16:36:20.662Z",
+        "timestamp": "2026-12-11T08:13:13.160Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1090,
+        "responseTimeMs": 856,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 27.8,
-        "last30d": 85.2
+        "last7d": 33.3,
+        "last30d": 84.9
       },
       "latencyMs": {
-        "latest": 1090,
-        "avg": 1017,
+        "latest": 856,
+        "avg": 973,
         "p95": 1090
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
-        "daysLeft": 33,
+        "daysLeft": 32,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -383,6 +383,11 @@
           "date": "2026-12-10",
           "checks": 2,
           "up": 2
+        },
+        {
+          "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -405,25 +410,25 @@
       "name": "Portail Mon espace MEJ",
       "url": "https://mej.tech.fr/",
       "current": {
-        "timestamp": "2026-12-10T16:36:20.662Z",
+        "timestamp": "2026-12-11T08:13:13.160Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 958,
+        "responseTimeMs": 802,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 27.8,
-        "last30d": 85.2
+        "last7d": 33.3,
+        "last30d": 84.9
       },
       "latencyMs": {
-        "latest": 958,
-        "avg": 1018,
-        "p95": 1077
+        "latest": 802,
+        "avg": 880,
+        "p95": 958
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
-        "daysLeft": 33,
+        "daysLeft": 32,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -781,6 +786,11 @@
           "date": "2026-12-10",
           "checks": 2,
           "up": 2
+        },
+        {
+          "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -803,25 +813,25 @@
       "name": "CRM Twenty (MEJ)",
       "url": "https://mej-crm.tech.fr/healthz",
       "current": {
-        "timestamp": "2026-12-10T16:36:20.662Z",
+        "timestamp": "2026-12-11T08:13:13.160Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 829,
+        "responseTimeMs": 640,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 27.8,
-        "last30d": 85.2
+        "last7d": 33.3,
+        "last30d": 84.9
       },
       "latencyMs": {
-        "latest": 829,
-        "avg": 773,
+        "latest": 640,
+        "avg": 735,
         "p95": 829
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
-        "daysLeft": 33,
+        "daysLeft": 32,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -1179,6 +1189,11 @@
           "date": "2026-12-10",
           "checks": 2,
           "up": 2
+        },
+        {
+          "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -1201,10 +1216,10 @@
       "name": "ENT scolaire",
       "url": "https://www.ent-scolaire.fr/",
       "current": {
-        "timestamp": "2026-12-10T16:36:20.662Z",
+        "timestamp": "2026-12-11T08:13:13.160Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1059,
+        "responseTimeMs": 1105,
         "error": null
       },
       "availability": {
@@ -1213,9 +1228,9 @@
         "last30d": 100
       },
       "latencyMs": {
-        "latest": 1059,
-        "avg": 1127,
-        "p95": 1194
+        "latest": 1105,
+        "avg": 1082,
+        "p95": 1105
       },
       "tls": {
         "validTo": "2027-01-24T13:04:31.000Z",
@@ -1577,6 +1592,11 @@
           "date": "2026-12-10",
           "checks": 2,
           "up": 2
+        },
+        {
+          "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
