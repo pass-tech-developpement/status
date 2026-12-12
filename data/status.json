@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:13:13.160Z",
+  "generatedAt": "2026-12-12T01:36:55.971Z",
   "intervalMinutes": 5,
   "targets": [
     {
@@ -7,21 +7,21 @@
       "name": "Supervision Pass Tech",
       "url": "https://services.tech.fr/",
       "current": {
-        "timestamp": "2026-12-11T08:13:13.160Z",
+        "timestamp": "2026-12-12T01:36:55.971Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 856,
+        "responseTimeMs": 497,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 33.3,
-        "last30d": 84.9
+        "last7d": 43.8,
+        "last30d": 84.7
       },
       "latencyMs": {
-        "latest": 856,
-        "avg": 973,
-        "p95": 1090
+        "latest": 497,
+        "avg": 677,
+        "p95": 856
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
@@ -386,6 +386,11 @@
         },
         {
           "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-12",
           "checks": 1,
           "up": 1
         }
@@ -410,21 +415,21 @@
       "name": "Portail Mon espace MEJ",
       "url": "https://mej.tech.fr/",
       "current": {
-        "timestamp": "2026-12-11T08:13:13.160Z",
+        "timestamp": "2026-12-12T01:36:55.971Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 802,
+        "responseTimeMs": 517,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 33.3,
-        "last30d": 84.9
+        "last7d": 43.8,
+        "last30d": 84.7
       },
       "latencyMs": {
-        "latest": 802,
-        "avg": 880,
-        "p95": 958
+        "latest": 517,
+        "avg": 660,
+        "p95": 802
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
@@ -789,6 +794,11 @@
         },
         {
           "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-12",
           "checks": 1,
           "up": 1
         }
@@ -813,21 +823,21 @@
       "name": "CRM Twenty (MEJ)",
       "url": "https://mej-crm.tech.fr/healthz",
       "current": {
-        "timestamp": "2026-12-11T08:13:13.160Z",
+        "timestamp": "2026-12-12T01:36:55.971Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 640,
+        "responseTimeMs": 633,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 33.3,
-        "last30d": 84.9
+        "last7d": 43.8,
+        "last30d": 84.7
       },
       "latencyMs": {
-        "latest": 640,
-        "avg": 735,
-        "p95": 829
+        "latest": 633,
+        "avg": 637,
+        "p95": 640
       },
       "tls": {
         "validTo": "2027-01-13T07:14:16.000Z",
@@ -1194,6 +1204,11 @@
           "date": "2026-12-11",
           "checks": 1,
           "up": 1
+        },
+        {
+          "date": "2026-12-12",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -1216,10 +1231,10 @@
       "name": "ENT scolaire",
       "url": "https://www.ent-scolaire.fr/",
       "current": {
-        "timestamp": "2026-12-11T08:13:13.160Z",
+        "timestamp": "2026-12-12T01:36:55.971Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1105,
+        "responseTimeMs": 879,
         "error": null
       },
       "availability": {
@@ -1228,13 +1243,13 @@
         "last30d": 100
       },
       "latencyMs": {
-        "latest": 1105,
-        "avg": 1082,
+        "latest": 879,
+        "avg": 992,
         "p95": 1105
       },
       "tls": {
         "validTo": "2027-01-24T13:04:31.000Z",
-        "daysLeft": 44,
+        "daysLeft": 43,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -1595,6 +1610,11 @@
         },
         {
           "date": "2026-12-11",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-12",
           "checks": 1,
           "up": 1
         }
