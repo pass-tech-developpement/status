@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:57:46.050Z",
+  "generatedAt": "2026-12-15T07:31:26.109Z",
   "intervalMinutes": 5,
   "targets": [
     {
@@ -7,25 +7,25 @@
       "name": "Supervision Pass Tech",
       "url": "https://services.tech.fr/",
       "current": {
-        "timestamp": "2026-12-14T09:57:46.050Z",
+        "timestamp": "2026-12-15T07:31:26.109Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 728,
+        "responseTimeMs": 904,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 84.6,
-        "last30d": 83.8
+        "last7d": 100,
+        "last30d": 83.1
       },
       "latencyMs": {
-        "latest": 728,
-        "avg": 631,
-        "p95": 728
+        "latest": 904,
+        "avg": 816,
+        "p95": 904
       },
       "tls": {
         "validTo": "2027-03-14T07:14:20.000Z",
-        "daysLeft": 89,
+        "daysLeft": 88,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -401,6 +401,11 @@
         },
         {
           "date": "2026-12-14",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-15",
           "checks": 1,
           "up": 1
         }
@@ -425,25 +430,25 @@
       "name": "Portail Mon espace MEJ",
       "url": "https://mej.tech.fr/",
       "current": {
-        "timestamp": "2026-12-14T09:57:46.050Z",
+        "timestamp": "2026-12-15T07:31:26.109Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 632,
+        "responseTimeMs": 843,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 84.6,
-        "last30d": 83.8
+        "last7d": 100,
+        "last30d": 83.1
       },
       "latencyMs": {
-        "latest": 632,
-        "avg": 550,
-        "p95": 632
+        "latest": 843,
+        "avg": 738,
+        "p95": 843
       },
       "tls": {
         "validTo": "2027-03-14T07:14:20.000Z",
-        "daysLeft": 89,
+        "daysLeft": 88,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -819,6 +824,11 @@
         },
         {
           "date": "2026-12-14",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-15",
           "checks": 1,
           "up": 1
         }
@@ -843,25 +853,25 @@
       "name": "CRM Twenty (MEJ)",
       "url": "https://mej-crm.tech.fr/healthz",
       "current": {
-        "timestamp": "2026-12-14T09:57:46.050Z",
+        "timestamp": "2026-12-15T07:31:26.109Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 399,
+        "responseTimeMs": 533,
         "error": null
       },
       "availability": {
         "last24h": 100,
-        "last7d": 84.6,
-        "last30d": 83.8
+        "last7d": 100,
+        "last30d": 83.1
       },
       "latencyMs": {
-        "latest": 399,
-        "avg": 393,
-        "p95": 399
+        "latest": 533,
+        "avg": 466,
+        "p95": 533
       },
       "tls": {
         "validTo": "2027-03-14T07:14:20.000Z",
-        "daysLeft": 89,
+        "daysLeft": 88,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -1237,6 +1247,11 @@
         },
         {
           "date": "2026-12-14",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-15",
           "checks": 1,
           "up": 1
         }
@@ -1261,10 +1276,10 @@
       "name": "ENT scolaire",
       "url": "https://www.ent-scolaire.fr/",
       "current": {
-        "timestamp": "2026-12-14T09:57:46.050Z",
+        "timestamp": "2026-12-15T07:31:26.109Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 696,
+        "responseTimeMs": 994,
         "error": null
       },
       "availability": {
@@ -1273,13 +1288,13 @@
         "last30d": 100
       },
       "latencyMs": {
-        "latest": 696,
-        "avg": 737,
-        "p95": 778
+        "latest": 994,
+        "avg": 845,
+        "p95": 994
       },
       "tls": {
         "validTo": "2027-01-24T13:04:31.000Z",
-        "daysLeft": 41,
+        "daysLeft": 40,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -1655,6 +1670,11 @@
         },
         {
           "date": "2026-12-14",
+          "checks": 1,
+          "up": 1
+        },
+        {
+          "date": "2026-12-15",
           "checks": 1,
           "up": 1
         }
