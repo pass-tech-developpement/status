@@ -1,13 +1,6 @@
 {
   "points": [
     {
-      "timestamp": "2026-11-16T09:05:56.836Z",
-      "isUp": true,
-      "httpStatus": 200,
-      "responseTimeMs": 1178,
-      "error": null
-    },
-    {
       "timestamp": "2026-11-16T19:32:28.683Z",
       "isUp": true,
       "httpStatus": 200,
@@ -517,6 +510,13 @@
       "httpStatus": 200,
       "responseTimeMs": 1010,
       "error": null
+    },
+    {
+      "timestamp": "2026-12-16T14:22:16.590Z",
+      "isUp": true,
+      "httpStatus": 200,
+      "responseTimeMs": 657,
+      "error": null
     }
   ],
   "daily": [
@@ -902,8 +902,8 @@
     },
     {
       "date": "2026-12-16",
-      "checks": 1,
-      "up": 1
+      "checks": 2,
+      "up": 2
     }
   ],
   "incidents": [
