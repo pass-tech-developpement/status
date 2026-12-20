@@ -552,6 +552,13 @@
       "httpStatus": 200,
       "responseTimeMs": 893,
       "error": null
+    },
+    {
+      "timestamp": "2026-12-20T10:57:44.134Z",
+      "isUp": true,
+      "httpStatus": 200,
+      "responseTimeMs": 1245,
+      "error": null
     }
   ],
   "daily": [
@@ -957,8 +964,8 @@
     },
     {
       "date": "2026-12-20",
-      "checks": 2,
-      "up": 2
+      "checks": 3,
+      "up": 3
     }
   ],
   "incidents": [
