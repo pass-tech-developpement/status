@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T05:48:03.768Z",
+  "generatedAt": "2026-12-30T13:13:04.805Z",
   "intervalMinutes": 5,
   "targets": [
     {
@@ -7,10 +7,10 @@
       "name": "Supervision Pass Tech",
       "url": "https://services.tech.fr/",
       "current": {
-        "timestamp": "2026-12-30T05:48:03.768Z",
+        "timestamp": "2026-12-30T13:13:04.805Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 804,
+        "responseTimeMs": 1088,
         "error": null
       },
       "availability": {
@@ -19,13 +19,13 @@
         "last30d": 85.4
       },
       "latencyMs": {
-        "latest": 804,
-        "avg": 892,
-        "p95": 1074
+        "latest": 1088,
+        "avg": 938,
+        "p95": 1088
       },
       "tls": {
         "validTo": "2027-03-14T07:14:20.000Z",
-        "daysLeft": 74,
+        "daysLeft": 73,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -476,8 +476,8 @@
         },
         {
           "date": "2026-12-30",
-          "checks": 1,
-          "up": 1
+          "checks": 2,
+          "up": 2
         }
       ],
       "incidents": [
@@ -500,10 +500,10 @@
       "name": "Portail Mon espace MEJ",
       "url": "https://mej.tech.fr/",
       "current": {
-        "timestamp": "2026-12-30T05:48:03.768Z",
+        "timestamp": "2026-12-30T13:13:04.805Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1205,
+        "responseTimeMs": 1030,
         "error": null
       },
       "availability": {
@@ -512,13 +512,13 @@
         "last30d": 85.4
       },
       "latencyMs": {
-        "latest": 1205,
-        "avg": 988,
+        "latest": 1030,
+        "avg": 964,
         "p95": 1205
       },
       "tls": {
         "validTo": "2027-03-14T07:14:20.000Z",
-        "daysLeft": 74,
+        "daysLeft": 73,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -969,8 +969,8 @@
         },
         {
           "date": "2026-12-30",
-          "checks": 1,
-          "up": 1
+          "checks": 2,
+          "up": 2
         }
       ],
       "incidents": [
@@ -993,10 +993,10 @@
       "name": "CRM Twenty (MEJ)",
       "url": "https://mej-crm.tech.fr/healthz",
       "current": {
-        "timestamp": "2026-12-30T05:48:03.768Z",
+        "timestamp": "2026-12-30T13:13:04.805Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 600,
+        "responseTimeMs": 499,
         "error": null
       },
       "availability": {
@@ -1005,13 +1005,13 @@
         "last30d": 85.4
       },
       "latencyMs": {
-        "latest": 600,
-        "avg": 749,
+        "latest": 499,
+        "avg": 708,
         "p95": 913
       },
       "tls": {
         "validTo": "2027-03-14T07:14:20.000Z",
-        "daysLeft": 74,
+        "daysLeft": 73,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -1462,8 +1462,8 @@
         },
         {
           "date": "2026-12-30",
-          "checks": 1,
-          "up": 1
+          "checks": 2,
+          "up": 2
         }
       ],
       "incidents": [
@@ -1486,10 +1486,10 @@
       "name": "ENT scolaire",
       "url": "https://www.ent-scolaire.fr/",
       "current": {
-        "timestamp": "2026-12-30T05:48:03.768Z",
+        "timestamp": "2026-12-30T13:13:04.805Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 1213,
+        "responseTimeMs": 1008,
         "error": null
       },
       "availability": {
@@ -1498,13 +1498,13 @@
         "last30d": 100
       },
       "latencyMs": {
-        "latest": 1213,
-        "avg": 1121,
-        "p95": 1229
+        "latest": 1008,
+        "avg": 1065,
+        "p95": 1213
       },
       "tls": {
         "validTo": "2027-03-25T13:04:25.000Z",
-        "daysLeft": 85,
+        "daysLeft": 84,
         "issuer": "Let's Encrypt"
       },
       "daily": [
@@ -1955,8 +1955,8 @@
         },
         {
           "date": "2026-12-30",
-          "checks": 1,
-          "up": 1
+          "checks": 2,
+          "up": 2
         }
       ],
       "incidents": [
