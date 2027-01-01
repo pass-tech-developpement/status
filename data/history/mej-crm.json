@@ -650,6 +650,13 @@
       "httpStatus": 200,
       "responseTimeMs": 473,
       "error": null
+    },
+    {
+      "timestamp": "2027-01-01T10:12:52.234Z",
+      "isUp": true,
+      "httpStatus": 200,
+      "responseTimeMs": 471,
+      "error": null
     }
   ],
   "daily": [
@@ -1115,8 +1122,8 @@
     },
     {
       "date": "2027-01-01",
-      "checks": 1,
-      "up": 1
+      "checks": 2,
+      "up": 2
     }
   ],
   "incidents": [
