@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:57:25.241Z",
+  "generatedAt": "2027-01-01T02:36:20.836Z",
   "intervalMinutes": 5,
   "targets": [
     {
@@ -7,20 +7,20 @@
       "name": "Supervision Pass Tech",
       "url": "https://services.tech.fr/",
       "current": {
-        "timestamp": "2026-12-31T21:57:25.241Z",
+        "timestamp": "2027-01-01T02:36:20.836Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 880,
+        "responseTimeMs": 687,
         "error": null
       },
       "availability": {
         "last24h": 100,
         "last7d": 100,
-        "last30d": 85.9
+        "last30d": 86
       },
       "latencyMs": {
-        "latest": 880,
-        "avg": 863,
+        "latest": 687,
+        "avg": 872,
         "p95": 1114
       },
       "tls": {
@@ -29,11 +29,6 @@
         "issuer": "Let's Encrypt"
       },
       "daily": [
-        {
-          "date": "2026-10-03",
-          "checks": 6,
-          "up": 6
-        },
         {
           "date": "2026-10-04",
           "checks": 6,
@@ -478,6 +473,11 @@
           "date": "2026-12-31",
           "checks": 4,
           "up": 4
+        },
+        {
+          "date": "2027-01-01",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -500,20 +500,20 @@
       "name": "Portail Mon espace MEJ",
       "url": "https://mej.tech.fr/",
       "current": {
-        "timestamp": "2026-12-31T21:57:25.241Z",
+        "timestamp": "2027-01-01T02:36:20.836Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 682,
+        "responseTimeMs": 493,
         "error": null
       },
       "availability": {
         "last24h": 100,
         "last7d": 100,
-        "last30d": 85.9
+        "last30d": 86
       },
       "latencyMs": {
-        "latest": 682,
-        "avg": 735,
+        "latest": 493,
+        "avg": 700,
         "p95": 1009
       },
       "tls": {
@@ -522,11 +522,6 @@
         "issuer": "Let's Encrypt"
       },
       "daily": [
-        {
-          "date": "2026-10-03",
-          "checks": 6,
-          "up": 6
-        },
         {
           "date": "2026-10-04",
           "checks": 6,
@@ -971,6 +966,11 @@
           "date": "2026-12-31",
           "checks": 4,
           "up": 4
+        },
+        {
+          "date": "2027-01-01",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -993,20 +993,20 @@
       "name": "CRM Twenty (MEJ)",
       "url": "https://mej-crm.tech.fr/healthz",
       "current": {
-        "timestamp": "2026-12-31T21:57:25.241Z",
+        "timestamp": "2027-01-01T02:36:20.836Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 659,
+        "responseTimeMs": 473,
         "error": null
       },
       "availability": {
         "last24h": 100,
         "last7d": 100,
-        "last30d": 85.9
+        "last30d": 86
       },
       "latencyMs": {
-        "latest": 659,
-        "avg": 606,
+        "latest": 473,
+        "avg": 600,
         "p95": 801
       },
       "tls": {
@@ -1015,11 +1015,6 @@
         "issuer": "Let's Encrypt"
       },
       "daily": [
-        {
-          "date": "2026-10-03",
-          "checks": 6,
-          "up": 6
-        },
         {
           "date": "2026-10-04",
           "checks": 6,
@@ -1464,6 +1459,11 @@
           "date": "2026-12-31",
           "checks": 4,
           "up": 4
+        },
+        {
+          "date": "2027-01-01",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
@@ -1486,10 +1486,10 @@
       "name": "ENT scolaire",
       "url": "https://www.ent-scolaire.fr/",
       "current": {
-        "timestamp": "2026-12-31T21:57:25.241Z",
+        "timestamp": "2027-01-01T02:36:20.836Z",
         "isUp": true,
         "httpStatus": 200,
-        "responseTimeMs": 905,
+        "responseTimeMs": 867,
         "error": null
       },
       "availability": {
@@ -1498,8 +1498,8 @@
         "last30d": 100
       },
       "latencyMs": {
-        "latest": 905,
-        "avg": 990,
+        "latest": 867,
+        "avg": 974,
         "p95": 1282
       },
       "tls": {
@@ -1508,11 +1508,6 @@
         "issuer": "Let's Encrypt"
       },
       "daily": [
-        {
-          "date": "2026-10-03",
-          "checks": 6,
-          "up": 6
-        },
         {
           "date": "2026-10-04",
           "checks": 6,
@@ -1957,6 +1952,11 @@
           "date": "2026-12-31",
           "checks": 4,
           "up": 4
+        },
+        {
+          "date": "2027-01-01",
+          "checks": 1,
+          "up": 1
         }
       ],
       "incidents": [
